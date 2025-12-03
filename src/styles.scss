@@ -1,0 +1,389 @@
+// ============================================
+// EPISTÉMIA - THEME & GLOBAL STYLES
+// Based on Charte Graphique
+// ============================================
+
+// COLORS
+$color-red-primary: #A50606;
+$color-yellow-accent: #FFDC24;
+$color-green-dark: #00625D;
+$color-green-medium: #56BF7C;
+$color-green-light: #A8FFD6;
+$color-beige-light: #EEE7C3;
+$color-beige-bg: #F6F6E9;
+$color-black: #000000;
+$color-grey-dark: #272727;
+$color-grey-medium: #393939;
+$color-purple: #B4304A;
+
+// FONTS
+$font-title: 'Kooperativ', serif;
+$font-subtitle: 'Roca One', serif;
+$font-body: 'Caudex', serif;
+
+// Z-INDEX SCALE
+$z-background: 1;
+$z-card: 10;
+$z-modal: 100;
+$z-overlay: 1000;
+
+// BREAKPOINTS
+$mobile: 480px;
+$tablet: 768px;
+$desktop: 1024px;
+$wide: 1440px;
+
+// ============================================
+// GLOBAL STYLES
+// ============================================
+
+@import url('https://fonts.googleapis.com/css2?family=Caudex:ital@0;1&family=Roca+One&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-body;
+  background: linear-gradient(135deg, $color-green-dark 0%, $color-green-medium 50%, $color-green-light 100%);
+  color: $color-grey-dark;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+// ============================================
+// TYPOGRAPHY
+// ============================================
+
+h1 {
+  font-family: $font-title;
+  font-size: 2.5rem;
+  color: $color-red-primary;
+  font-weight: 700;
+  margin-bottom: 1rem;
+
+  @media (max-width: $tablet) {
+    font-size: 2rem;
+  }
+
+  @media (max-width: $mobile) {
+    font-size: 1.5rem;
+  }
+}
+
+h2 {
+  font-family: $font-title;
+  font-size: 2rem;
+  color: $color-red-primary;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+
+  @media (max-width: $tablet) {
+    font-size: 1.5rem;
+  }
+
+  @media (max-width: $mobile) {
+    font-size: 1.2rem;
+  }
+}
+
+h3 {
+  font-family: $font-subtitle;
+  font-size: 1.5rem;
+  color: $color-red-primary;
+  margin-bottom: 0.5rem;
+
+  @media (max-width: $tablet) {
+    font-size: 1.2rem;
+  }
+}
+
+p {
+  font-family: $font-body;
+  font-size: 1rem;
+  color: $color-grey-dark;
+  margin-bottom: 1rem;
+}
+
+// ============================================
+// BUTTONS & INTERACTIVE
+// ============================================
+
+button,
+.btn {
+  font-family: $font-title;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(0);
+  }
+}
+
+.btn-primary {
+  background-color: $color-red-primary;
+  color: $color-beige-light;
+  border: 2px solid $color-red-primary;
+
+  &:hover:not(:disabled) {
+    background-color: darken($color-red-primary, 10%);
+    border-color: darken($color-red-primary, 10%);
+  }
+}
+
+.btn-secondary {
+  background-color: $color-yellow-accent;
+  color: $color-grey-dark;
+  border: 2px solid $color-yellow-accent;
+
+  &:hover:not(:disabled) {
+    background-color: darken($color-yellow-accent, 10%);
+    border-color: darken($color-yellow-accent, 10%);
+  }
+}
+
+.btn-success {
+  background-color: $color-green-medium;
+  color: white;
+  border: 2px solid $color-green-medium;
+
+  &:hover:not(:disabled) {
+    background-color: darken($color-green-medium, 10%);
+    border-color: darken($color-green-medium, 10%);
+  }
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: $color-red-primary;
+  border: 2px solid $color-red-primary;
+
+  &:hover:not(:disabled) {
+    background-color: $color-red-primary;
+    color: $color-beige-light;
+  }
+}
+
+// ============================================
+// CARDS & CONTAINERS
+// ============================================
+
+.card {
+  background-color: $color-beige-light;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: $tablet) {
+    padding: 0 15px;
+  }
+
+  @media (max-width: $mobile) {
+    padding: 0 10px;
+  }
+}
+
+// ============================================
+// ANIMATIONS
+// ============================================
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes flipCard {
+  0% {
+    transform: rotateY(0deg);
+  }
+  50% {
+    transform: rotateY(90deg);
+  }
+  100% {
+    transform: rotateY(0deg);
+  }
+}
+
+// ============================================
+// UTILITY CLASSES
+// ============================================
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid-center {
+  display: grid;
+  place-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt {
+  &-1 { margin-top: 0.5rem; }
+  &-2 { margin-top: 1rem; }
+  &-3 { margin-top: 1.5rem; }
+  &-4 { margin-top: 2rem; }
+}
+
+.mb {
+  &-1 { margin-bottom: 0.5rem; }
+  &-2 { margin-bottom: 1rem; }
+  &-3 { margin-bottom: 1.5rem; }
+  &-4 { margin-bottom: 2rem; }
+}
+
+.p {
+  &-1 { padding: 0.5rem; }
+  &-2 { padding: 1rem; }
+  &-3 { padding: 1.5rem; }
+  &-4 { padding: 2rem; }
+}
+
+.opacity {
+  &-50 { opacity: 0.5; }
+  &-75 { opacity: 0.75; }
+  &-100 { opacity: 1; }
+}
+
+// ============================================
+// RESPONSIVE GRID
+// ============================================
+
+.grid {
+  display: grid;
+  gap: 20px;
+
+  &-2 {
+    grid-template-columns: repeat(2, 1fr);
+
+    @media (max-width: $tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &-3 {
+    grid-template-columns: repeat(3, 1fr);
+
+    @media (max-width: $tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $mobile) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &-4 {
+    grid-template-columns: repeat(4, 1fr);
+
+    @media (max-width: $tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $mobile) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

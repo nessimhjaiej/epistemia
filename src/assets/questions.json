@@ -1,0 +1,288 @@
+[
+  {
+    "id": "q1",
+    "category": "easy",
+    "text": "What is the foundation of knowledge according to empiricism?",
+    "choices": ["Experience and observation", "Reason and logic", "Authority and faith"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q2",
+    "category": "easy",
+    "text": "Who is considered the father of rationalism?",
+    "choices": ["René Descartes", "David Hume", "John Locke"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q3",
+    "category": "easy",
+    "text": "What does epistemology study?",
+    "choices": ["The nature of knowledge", "The nature of being", "The nature of beauty"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q4",
+    "category": "easy",
+    "text": "What is the basis of the scientific method?",
+    "choices": ["Empirical observation", "Pure reason", "Intuition"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q5",
+    "category": "easy",
+    "text": "Which philosopher argued that 'I think, therefore I am'?",
+    "choices": ["Descartes", "Hume", "Kant"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q6",
+    "category": "medium",
+    "text": "What is the problem of induction?",
+    "choices": [
+      "Moving from specific instances to general conclusions without certainty",
+      "The inability to count correctly",
+      "Too many scientific conclusions"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q7",
+    "category": "medium",
+    "text": "According to Kant, what are the two sources of knowledge?",
+    "choices": ["Sense and understanding", "Reason and faith", "Experience and intuition"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q8",
+    "category": "medium",
+    "text": "What is coherentism in epistemology?",
+    "choices": [
+      "Beliefs are justified by coherence with other beliefs",
+      "Beliefs must correspond to reality",
+      "Beliefs are always individual"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q9",
+    "category": "medium",
+    "text": "What is foundationalism?",
+    "choices": [
+      "Some beliefs serve as foundational truths for others",
+      "All beliefs are equally important",
+      "Beliefs have no hierarchy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q10",
+    "category": "medium",
+    "text": "What does skepticism claim about knowledge?",
+    "choices": [
+      "We cannot have certain knowledge about many things",
+      "All knowledge is certain",
+      "Knowledge is impossible"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q11",
+    "category": "hard",
+    "text": "What is the Gettier problem in epistemology?",
+    "choices": [
+      "Justified true belief may not be sufficient for knowledge",
+      "The problem of finding true books",
+      "The difficulty of understanding grammar"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q12",
+    "category": "hard",
+    "text": "What does logical positivism claim about metaphysical statements?",
+    "choices": [
+      "They are meaningless or unverifiable",
+      "They are always true",
+      "They require religious faith"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q13",
+    "category": "hard",
+    "text": "What is the distinction between a priori and a posteriori knowledge?",
+    "choices": [
+      "A priori is independent of experience; a posteriori depends on experience",
+      "A priori requires experience; a posteriori does not",
+      "There is no difference"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q14",
+    "category": "hard",
+    "text": "What does 'reliabilism' claim about knowledge?",
+    "choices": [
+      "Beliefs are justified if produced by reliable processes",
+      "All beliefs are equally reliable",
+      "Reliability cannot be measured"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q15",
+    "category": "hard",
+    "text": "What is the difference between knowledge and justified true belief?",
+    "choices": [
+      "Knowledge requires more than just justified true belief",
+      "They are identical",
+      "Justified true belief is always knowledge"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q16",
+    "category": "random",
+    "text": "Who wrote 'An Essay Concerning Human Understanding'?",
+    "choices": ["John Locke", "David Hume", "Bertrand Russell"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q17",
+    "category": "random",
+    "text": "What is phenomenology concerned with?",
+    "choices": [
+      "The study of conscious experience and perception",
+      "The study of phenomena in physics",
+      "The study of historical events"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q18",
+    "category": "random",
+    "text": "What does pragmatism emphasize?",
+    "choices": [
+      "The practical consequences of beliefs",
+      "Abstract eternal truths",
+      "The structure of language"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q19",
+    "category": "random",
+    "text": "What is the focus of existentialism?",
+    "choices": [
+      "Individual existence and choice",
+      "Universal abstract forms",
+      "Material conditions"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q20",
+    "category": "random",
+    "text": "Who developed the critique of pure reason?",
+    "choices": ["Immanuel Kant", "Georg Hegel", "Friedrich Nietzsche"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q21",
+    "category": "risk",
+    "text": "Is coherentism a complete and sufficient theory of justification?",
+    "choices": ["Debatable - it has significant challenges", "Yes, definitely", "No, absolutely not"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q22",
+    "category": "risk",
+    "text": "Can knowledge be certain in postmodern epistemology?",
+    "choices": [
+      "Postmodernism questions certainty and absolute truth",
+      "Yes, more certain than ever",
+      "Knowledge is irrelevant in postmodernity"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q23",
+    "category": "risk",
+    "text": "What is the relationship between truth and reality?",
+    "choices": [
+      "Debated among philosophers with multiple valid perspectives",
+      "They are identical",
+      "They are completely unrelated"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q24",
+    "category": "risk",
+    "text": "Can human reason alone determine moral truths?",
+    "choices": [
+      "This is a fundamental philosophical debate",
+      "Yes, without question",
+      "No, it's impossible"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q25",
+    "category": "risk",
+    "text": "Is science the only valid form of knowledge?",
+    "choices": [
+      "Disputed - many argue other forms of knowledge exist",
+      "Yes, exclusively",
+      "No, not at all"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q26",
+    "category": "fauxPas",
+    "text": "According to positivism, are ethical statements scientifically verifiable?",
+    "choices": ["No, they are not", "Yes, always", "Sometimes maybe"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q27",
+    "category": "fauxPas",
+    "text": "What does Occam's Razor suggest?",
+    "choices": [
+      "Simpler explanations are preferable to complex ones",
+      "Complex theories are always true",
+      "Simplicity never matters in science"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q28",
+    "category": "fauxPas",
+    "text": "Is the mind-body problem solved in contemporary philosophy?",
+    "choices": ["No, it remains a major debate", "Yes, completely solved", "It doesn't exist"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q29",
+    "category": "fauxPas",
+    "text": "What does the verification principle claim?",
+    "choices": [
+      "Statements are meaningful only if empirically verifiable",
+      "All statements are meaningful",
+      "Verification is impossible"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q30",
+    "category": "fauxPas",
+    "text": "Can we know the external world exists?",
+    "choices": [
+      "This is debated by philosophers with various positions",
+      "Yes, absolutely and immediately",
+      "No, it's purely subjective"
+    ],
+    "correctAnswer": 0
+  }
+]
